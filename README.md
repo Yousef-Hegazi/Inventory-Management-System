@@ -304,33 +304,6 @@ Although this encryption is intentionally simple for learning purposes, it demon
 
 ---
 
-# 🧠 Algorithms & Programming Concepts
-
-The project was developed using fundamental Data Structures and Programming concepts taught during the training program.
-
-### Programming Concepts
-
-- Functions
-- Structures (`struct`)
-- Arrays
-- Modular Programming
-- File Handling
-- Input Validation
-- Exception Handling
-- Console Formatting
-
-### Algorithms
-
-The project implements several fundamental algorithms, including:
-
-- Linear Search
-- Bubble Sort
-- Sequential Data Processing
-
-These algorithms were selected to keep the implementation simple, readable, and suitable for educational purposes.
-
----
-
 # 🛠️ Technologies Used
 
 ### Programming Language
