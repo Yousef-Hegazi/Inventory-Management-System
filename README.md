@@ -1,3 +1,24 @@
+## 📑 Table of Contents
+
+- Introduction
+- Developers
+- Project Highlights
+- Features
+- Statistics
+- Input Validation
+- User Experience
+- Data Persistence
+- Security
+- Algorithms & Programming Concepts
+- Technologies Used
+- Project Structure
+- Getting Started
+- Program Workflow
+- Version History
+- Future Improvements
+- Acknowledgment
+- Final Note
+
 # 📦 Inventory Management System
 
 A professional **Console-Based Inventory Management System** developed in **C++** to provide a complete solution for managing products, inventory, and sales operations.
