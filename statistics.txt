@@ -1,0 +1,37 @@
+========== Store Statistics ==========
+
+Total Products        : 5
+Total Quantity        : 353
+Inventory Value       : 29100.00
+Most Expensive        : meat (190.00)
+Cheapest Product      : water (6.00)
+Average Product Price : 95.20
+
+Top 5 Most Expensive Products
+1. meat - Price: 190.00
+2. eggs - Price: 115.00
+3. fish - Price: 110.00
+4. milk - Price: 55.00
+5. water - Price: 6.00
+
+Top 5 Lowest Stock Products
+1. fish - Quantity: 4
+2. meat - Quantity: 26
+3. milk - Quantity: 33
+4. water - Quantity: 105
+5. eggs - Quantity: 185
+
+========== Additional Statistics ==========
+
+Unsold Products:
+- milk | Price: 55.00 | Quantity: 33
+- fish | Price: 110.00 | Quantity: 4
+- meat | Price: 190.00 | Quantity: 26
+
+Highest Inventory Value Product : eggs
+Lowest Inventory Value Product  : fish
+Average Stock Quantity          : 70.60
+Total Sold Units                : 51
+Total Stock Units               : 353
+Most Sold Product               : eggs
+Least Sold Product              : water
