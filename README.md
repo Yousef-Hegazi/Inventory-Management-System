@@ -15,7 +15,7 @@ Whether adding new products, tracking sales, monitoring stock levels, or generat
 - **Ahmed El Attar**
 
 > GitHub Profiles:
-> - [Yousef]()
+> - [Yousef](https://github.com/Yousef-Hegazi)
 > - [Esraa]()
 > - [Ahmed]()
 
