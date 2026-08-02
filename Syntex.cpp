@@ -1463,9 +1463,7 @@ void exportStatistics()
         }
     }
 
-    file << "Highest Inventory Value Product: " << inventory[highestIndex].name << endl;
-
-    file << endl;
+    file << "Highest Inventory Value Product : " << inventory[highestIndex].name << endl;
 
     int lowestIndex = 0;
 
@@ -1478,42 +1476,7 @@ void exportStatistics()
         }
     }
 
-    file << "Lowest Inventory Value Product: " << inventory[lowestIndex].name << endl;
-
-    file << endl;
-
-    int totalSoldUnits = 0;
-
-    for (int i = 0; i < productCount; i++)
-    {
-        totalSoldUnits += inventory[i].totalSold;
-    }
-
-    file << "Total Sold Units: " << totalSoldUnits << endl;
-
-    file << endl;
-
-    int totalStockUnits = 0;
-
-    for (int i = 0; i < productCount; i++)
-    {
-        totalStockUnits += inventory[i].quantity;
-    }
-
-    file << "Total Stock Units: " << totalStockUnits << endl;
-
-    file << endl;
-
-    double sum = 0;
-
-    for (int i = 0; i < productCount; i++)
-    {
-        sum += inventory[i].price;
-    }
-
-    file << "Average Product Price: " << sum / productCount << endl;
-
-    file << endl;
+    file << "Lowest Inventory Value Product  : " << inventory[lowestIndex].name << endl;
 
     double totalStock = 0;
 
@@ -1522,9 +1485,25 @@ void exportStatistics()
         totalStock += inventory[i].quantity;
     }
 
-    file << "Average Stock Quantity: " << totalStock / productCount << endl;
+    file << "Average Stock Quantity          : " << totalStock / productCount << endl;
 
-    file << endl;
+    int totalSoldUnits = 0;
+
+    for (int i = 0; i < productCount; i++)
+    {
+        totalSoldUnits += inventory[i].totalSold;
+    }
+
+    file << "Total Sold Units                : " << totalSoldUnits << endl;
+
+    int totalStockUnits = 0;
+
+    for (int i = 0; i < productCount; i++)
+    {
+        totalStockUnits += inventory[i].quantity;
+    }
+
+    file << "Total Stock Units               : " << totalStockUnits << endl;
 
     int mostSoldIndex = 0;
 
@@ -1536,9 +1515,7 @@ void exportStatistics()
         }
     }
 
-    file << "Most Sold Product: " << inventory[mostSoldIndex].name << endl;
-
-    file << endl;
+    file << "Most Sold Product               : " << inventory[mostSoldIndex].name << endl;
 
     int leastSoldIndex = -1;
 
@@ -1555,7 +1532,7 @@ void exportStatistics()
 
     if (leastSoldIndex != -1)
     {
-        file << "Least Sold Product: " << inventory[leastSoldIndex].name << endl;
+        file << "Least Sold Product              : " << inventory[leastSoldIndex].name << endl;
     }
     else
     {
